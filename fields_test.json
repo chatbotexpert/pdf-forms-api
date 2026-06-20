@@ -1,0 +1,14 @@
+{
+  "Employee Name": {
+    "type": "TextField",
+    "value": "John Doe"
+  },
+  "4 Employees job title": {
+    "type": "TextField",
+    "value": "Software Engineer"
+  },
+  "Pregnancy The condition is pregnancy": {
+    "type": "CheckBox",
+    "value": "true"
+  }
+}
